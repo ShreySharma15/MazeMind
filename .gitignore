@@ -1,0 +1,16 @@
+# Local credentials (examples remain trackable)
+.env
+.env.*
+!.env.example
+
+# Editor / operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary editor files
+*.swp
+*.swo
+*~
